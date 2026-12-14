@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the R code used to reproduce the simulation results in the report *Exploring Optimal Transport and Multivariate Quantiles*.
+This repository contains the R code used to reproduce the simulation results in the report *Exploring optimal transport and multivariate quantiles*.
 
 ## Requirements
 
@@ -16,8 +16,7 @@ Download this repository and run each R script independently in RStudio.
 | R script | Description |
 |---|---|
 | `figure1.R` | Quantile contours of the standard bivariate Gaussian distribution obtained through optimal transport from the bivariate uniform distribution.|
-| `figure2.R` | Quantile contours of the Gaussian mixture distribution obtained through the entropically
-regularized optimal transport from the bivariate uniform distribution.|
+| `figure2.R` | Quantile contours of the Gaussian mixture distribution obtained through the entropically regularized optimal transport from the bivariate uniform distribution.|
 | `figure3.R` | Comparison of Quantile Functions.|
 
 Each script generates the corresponding figure. 
